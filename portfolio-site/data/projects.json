@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "slug": "moss-growth",
+    "title": "Moss Growth Simulation",
+    "description": "Organic spreading visual inspired by moss, lichen, and bacteria growth.",
+    "concept": "A living surface slowly expands from the pointer, creating soft clusters that feel botanical and computational.",
+    "interaction": "Move and press the mouse to seed new growth.",
+    "technical": "Particle agents use noise-driven drift, translucent drawing, and responsive canvas resizing.",
+    "tags": ["generative", "mouse", "nature"]
+  },
+  {
+    "id": 2,
+    "slug": "rain-memory",
+    "title": "Rain Memory",
+    "description": "Falling marks collect into a quiet archive of motion.",
+    "concept": "Rain becomes a drawing tool, leaving layered traces that accumulate like remembered weather.",
+    "interaction": "Move the mouse to bend rainfall; click to clear the surface.",
+    "technical": "A simple particle field responds to pointer distance and wraps around the canvas.",
+    "tags": ["particles", "mouse", "motion"]
+  },
+  {
+    "id": 3,
+    "slug": "sound-bloom",
+    "title": "Sound Bloom",
+    "description": "A microphone-inspired bloom that reacts to simulated volume.",
+    "concept": "Audio energy is translated into petals and pulsing rings, visualizing invisible sound.",
+    "interaction": "Drag horizontally to change the bloom intensity.",
+    "technical": "Uses mapped pointer input as a microphone-safe fallback for public portfolio viewing.",
+    "tags": ["audio", "interactive", "fallback"]
+  },
+  {
+    "id": 4,
+    "slug": "orbit-garden",
+    "title": "Orbit Garden",
+    "description": "Small bodies orbit a shared center like seeds in a kinetic garden.",
+    "concept": "The sketch balances celestial motion with plant-like colors and gentle rhythm.",
+    "interaction": "Move the pointer to pull orbit paths off-center.",
+    "technical": "Trigonometric motion and easing create layered circular paths.",
+    "tags": ["math", "motion", "mouse"]
+  },
+  {
+    "id": 5,
+    "slug": "pixel-pond",
+    "title": "Pixel Pond",
+    "description": "A low-resolution pond ripples as the viewer moves across it.",
+    "concept": "Digital pixels behave like a living water surface.",
+    "interaction": "Hover to disturb the pond grid.",
+    "technical": "Grid cells calculate distance from the pointer and time-based wave offsets.",
+    "tags": ["grid", "water", "interactive"]
+  },
+  {
+    "id": 6,
+    "slug": "constellation-notes",
+    "title": "Constellation Notes",
+    "description": "A network of points draws temporary relationships in space.",
+    "concept": "Lines appear and fade as if ideas are connecting and disconnecting.",
+    "interaction": "Move the pointer to attract nearby nodes.",
+    "technical": "Distance thresholds determine link opacity across animated node positions.",
+    "tags": ["network", "generative", "mouse"]
+  },
+  {
+    "id": 7,
+    "slug": "wind-field",
+    "title": "Wind Field",
+    "description": "A field of strokes turns with invisible air currents.",
+    "concept": "The canvas behaves like tall grass responding to wind.",
+    "interaction": "Drag to change wind direction.",
+    "technical": "Noise-based vector angles drive hundreds of short line segments.",
+    "tags": ["noise", "field", "motion"]
+  },
+  {
+    "id": 8,
+    "slug": "shape-diary",
+    "title": "Shape Diary",
+    "description": "Geometric entries stack into a daily visual record.",
+    "concept": "Simple forms become a personal archive through repetition and variation.",
+    "interaction": "Click to add a new diary mark.",
+    "technical": "Stores transient marks in an array and animates scale, rotation, and opacity.",
+    "tags": ["geometry", "click", "archive"]
+  },
+  {
+    "id": 9,
+    "slug": "cellular-tide",
+    "title": "Cellular Tide",
+    "description": "Cell-like tiles pulse in waves across the screen.",
+    "concept": "Biology and tide patterns merge into a slow cellular animation.",
+    "interaction": "Move the pointer to create a local current.",
+    "technical": "Each cell combines sine timing with pointer distance for responsive scale.",
+    "tags": ["cells", "wave", "responsive"]
+  },
+  {
+    "id": 10,
+    "slug": "type-echo",
+    "title": "Type Echo",
+    "description": "Typed letters become drifting visual echoes.",
+    "concept": "Language turns into motion, making text feel physical and temporary.",
+    "interaction": "Type any letters; Backspace clears the latest echo.",
+    "technical": "Keyboard input creates animated glyph objects with independent velocity.",
+    "tags": ["keyboard", "type", "motion"]
+  },
+  {
+    "id": 11,
+    "slug": "final-synthesis",
+    "title": "Final Synthesis",
+    "description": "A combined sketch of growth, orbit, and responsive color.",
+    "concept": "The semester closes with a layered ecosystem of earlier techniques.",
+    "interaction": "Move the pointer to guide the system; click to shift palettes.",
+    "technical": "Combines particles, circular motion, palette state, and translucent trails.",
+    "tags": ["final", "generative", "interactive"]
+  }
+]
